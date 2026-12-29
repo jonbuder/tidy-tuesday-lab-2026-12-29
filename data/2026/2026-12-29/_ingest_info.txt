@@ -1,0 +1,3 @@
+week: 2026-12-29
+ingested_at: 2026-12-29T08:58:34
+files: apc.csv, countries.csv, oecd.csv
