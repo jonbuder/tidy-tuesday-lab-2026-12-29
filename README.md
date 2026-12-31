@@ -55,7 +55,12 @@ tidy_tuesday/
         oecd.csv
         _data_dictionary_*.csv
         _ingest_info.txt
-```
+```<img width="2278" height="1124" alt="Screenshot 2026-12-30 182334" src="https://github.com/user-attachments/assets/55005136-8ea7-4854-8a42-9b244ddbd989" />
+<img width="2270" height="1122" alt="Screenshot 2026-12-30 182256" src="https://github.com/user-attachments/assets/b555bbe9-0cb0-40d1-8b81-dcb77fcbafbe" />
+<img width="2272" height="1120" alt="Screenshot 2026-12-30 182218" src="https://github.com/user-attachments/assets/8019165f-c2a4-4620-9f58-a5ba2ad3430a" />
+<img width="2276" height="1142" alt="Screenshot 2026-12-30 182115" src="https://github.com/user-attachments/assets/8c6fbcda-b4e5-4078-9aed-fff92d56c590" />
+<img width="2280" height="1138" alt="Screenshot 2026-12-30 182033" src="https://github.com/user-attachments/assets/0d9ee900-e76e-4eba-90dc-f132c3bc330c" />
+
 
 ## Workflow
 
